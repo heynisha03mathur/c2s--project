@@ -1,0 +1,6 @@
+RESULT P=1 images=100 mismatches=0 cycles_per_image=2422
+RESULT P=2 images=100 mismatches=0 cycles_per_image=1217
+RESULT P=4 images=100 mismatches=0 cycles_per_image=631
+RESULT P=8 images=100 mismatches=0 cycles_per_image=338
+RESULT P=16 images=100 mismatches=0 cycles_per_image=175
+RESULT P=32 images=100 mismatches=0 cycles_per_image=110
