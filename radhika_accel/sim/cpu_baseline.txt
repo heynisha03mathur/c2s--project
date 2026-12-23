@@ -1,0 +1,3 @@
+numpy       :      10.5 us/image
+python loop :     490.4 us/image
+numpy matches golden: True
